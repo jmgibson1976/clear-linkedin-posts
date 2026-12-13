@@ -1,0 +1,37 @@
+{
+  "name": "clear-linkedin-posts",
+  "version": "0.2.0",
+  "description": "Chrome extension that deletes the posts on a LinkedIn company page you manage.",
+  "keywords": [
+    "chrome-extension",
+    "linkedin",
+    "delete-posts",
+    "manifest-v3"
+  ],
+  "homepage": "https://github.com/jmgibson1976/ClearLinkedInPosts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmgibson1976/ClearLinkedInPosts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jmgibson1976/ClearLinkedInPosts/issues"
+  },
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "jest-environment-jsdom": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "testEnvironmentOptions": {
+      "url": "https://www.linkedin.com/company/sample/admin/page-posts/published/"
+    },
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
+  }
+}
